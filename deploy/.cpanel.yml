@@ -11,5 +11,9 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/phoenix/public_html/code.phoenix-bs.com/
+    # Default home: code.marketingoverthemoon.com (cPanel account "motm").
+    - export DEPLOYPATH=/home/motm/public_html/code.marketingoverthemoon.com/
+    # The old phoenix account still deploys to code.phoenix-bs.com until the
+    # redirect is in place. Two homes, one build, zero downtime.
+    - if test "$(whoami)" = "phoenix"; then export DEPLOYPATH=/home/phoenix/public_html/code.phoenix-bs.com/; fi
     - /bin/rsync -a --exclude='.git' --exclude='.cpanel.yml' --exclude='.nojekyll' --exclude='cgi-bin' ./ $DEPLOYPATH
