@@ -1,75 +1,40 @@
-# React + TypeScript + Vite
+# N/DEV: Nina's developer portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live:** https://code.marketingoverthemoon.com
 
-Currently, two official plugins are available:
+The projects I've designed, built and run: SaaS platforms, client sites and products in development. Each project has a case study, and the live ones show the real site inside an interactive window.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Projects on the site
 
-## React Compiler
+| Project | What it is | Status |
+| --- | --- | --- |
+| CO Print Press | Custom print ordering and production management | Live |
+| RunThe (RunTheJob, RunTheBiz, RunTheAgency) | One multi-tenant SaaS engine, three products, plus Flutter phone apps | Live |
+| FRAP / coaching | Membership and business growth platform | In development |
+| Isolated Bodywork | Client website and business management app | Client project |
+| NLCS | Roofing contractor website, SEO and lead capture (rebuild off WordPress) | Client project |
+| USA Pool Madness | Pool tournament platform | Live, in development |
+| LingoVenture | Gamified, conversation-first language learning | In development |
+| Orbit Your Marketing | Marketing platform for service businesses | In development |
+| Elevated Financial | My accounting and CFO practice's website | My business |
+| Marketing Over The Moon | My web design, development and hosting studio | My business |
+| Midnight Orchid TC | Brand and website launch for a transaction coordination business | In progress |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Most of these codebases are private (client work and products with paying customers). I'm happy to walk through any of them live.
 
-## Expanding the ESLint configuration
+## How this site is built
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React, TypeScript and Vite, hand-written CSS, no UI framework.
+- One case-study template fed by `src/data/caseStudies.ts`: adding a project is one entry there and one card in `src/components/ProjectGallery.tsx`.
+- Live previews: real sites rendered at desktop width and scaled into each card (only sites that allow being framed by this domain).
+- Deploys: every push to `main` builds in GitHub Actions and saves only the built files to the `production` branch; the server pulls that branch. No server keys live in this public repo, and the server never needs Node.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Run it
 
 ```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+npm ci
+npm run dev
 ```
+
+---
+N/DEV · a Marketing Over The Moon studio

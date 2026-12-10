@@ -110,6 +110,26 @@
   background: radial-gradient(circle at 55% 40%, rgba(100,45,190,.45), transparent 60%), #110921;
 }
 
+.visual-language {
+  background: radial-gradient(circle at 40% 40%, rgba(236,72,153,.32), transparent 60%), #1a0a1f;
+}
+
+.visual-orbit {
+  background: radial-gradient(circle at 60% 50%, rgba(56,189,248,.3), transparent 60%), #071524;
+}
+
+.visual-finance {
+  background: radial-gradient(circle at 45% 40%, rgba(16,185,129,.28), transparent 60%), #08181a;
+}
+
+.visual-studio {
+  background: radial-gradient(circle at 55% 35%, rgba(250,204,21,.22), transparent 60%), #14101f;
+}
+
+.visual-orchid {
+  background: radial-gradient(circle at 50% 50%, rgba(168,85,247,.4), transparent 60%), #0e0618;
+}
+
 .visual-grid {
   position: absolute;
   inset: 0;
