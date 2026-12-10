@@ -40,9 +40,9 @@ const projects: Project[] = [
     name: 'RunThe Ecosystem',
     category: 'Platforms',
     description:
-      'One software ecosystem with distinct experiences for field service, agency management, and business operations.',
-    technologies: ['Laravel', 'Livewire', 'PHP'],
-    status: 'Product development',
+      'One SaaS engine, three live products: RunTheJob, RunTheBiz and RunTheAgency. Pipelines, canvassing with storm maps, texting, time clock, money reports, AI assistant and phone apps.',
+    technologies: ['Laravel', 'Livewire', 'Stripe', 'Flutter'],
+    status: 'Live',
     visual: 'operations',
     featured: true,
   },
@@ -74,8 +74,8 @@ const projects: Project[] = [
     name: 'NLCS',
     category: 'Websites',
     description:
-      'Custom WordPress development for a contracting and home services business.',
-    technologies: ['WordPress', 'PHP', 'JavaScript'],
+      'Website, SEO and lead capture for a roofing and restoration contractor, being rebuilt off WordPress as a fast custom PHP site.',
+    technologies: ['PHP', 'SEO', 'JavaScript'],
     status: 'Client project',
     visual: 'contracting',
   },
@@ -89,6 +89,61 @@ const projects: Project[] = [
     technologies: ['Product Design', 'Architecture'],
     status: 'Planning / development',
     visual: 'pool',
+  },
+  {
+    id: 'lingo',
+    number: '07',
+    name: 'LingoVenture',
+    category: 'Platforms',
+    description:
+      'Gamified, conversation-first language learning. Tagalog and Taglish first, Spanish and French next.',
+    technologies: ['PHP', 'JavaScript', 'Gamification'],
+    status: 'In development',
+    visual: 'language',
+  },
+  {
+    id: 'orbit',
+    number: '08',
+    name: 'Orbit Your Marketing',
+    category: 'Platforms',
+    description:
+      'A marketing platform for small service businesses, with screen casting and social publishing on the way.',
+    technologies: ['PHP', 'Social APIs'],
+    status: 'In development',
+    visual: 'orbit',
+  },
+  {
+    id: 'elevated',
+    number: '09',
+    name: 'Elevated Financial',
+    category: 'Websites',
+    description:
+      'The website for my accounting, bookkeeping, fractional CFO and tax strategy practice.',
+    technologies: ['Web Design', 'SEO'],
+    status: 'My business',
+    visual: 'finance',
+  },
+  {
+    id: 'motm',
+    number: '10',
+    name: 'Marketing Over The Moon',
+    category: 'Websites',
+    description:
+      'My web design, development and hosting studio, home to most of the sites on this page.',
+    technologies: ['PHP', 'Laravel', 'Hosting'],
+    status: 'My business',
+    visual: 'studio',
+  },
+  {
+    id: 'orchid',
+    number: '11',
+    name: 'Midnight Orchid TC',
+    category: 'Websites',
+    description:
+      'Name, brand, website and setup for a new real estate transaction coordination business.',
+    technologies: ['Branding', 'Web Design'],
+    status: 'In progress',
+    visual: 'orchid',
   },
 ]
 
@@ -164,7 +219,7 @@ export default function ProjectGallery() {
               ) : (
                 <ProjectPreview projectId={project.id} />
               )}
-              <span className="project-number">{project.number} / 06</span>
+              <span className="project-number">{project.number} / {String(projects.length).padStart(2, '0')}</span>
             </div>
 
             <div className="project-info">

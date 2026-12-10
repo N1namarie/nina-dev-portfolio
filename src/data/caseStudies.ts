@@ -48,20 +48,19 @@ export const caseStudies: Record<string, CaseStudy> = {
     category: 'PLATFORM / OPERATIONS / SAAS',
     headline: 'ONE ENGINE. THREE EXPERIENCES.',
     description:
-      'A single software ecosystem powering RunTheJob, RunTheAgency, and RunTheBiz.',
+      'One multi-tenant SaaS engine powering three products: RunTheJob for roofing and restoration contractors, RunTheBiz for small businesses, and RunTheAgency for agencies.',
     challenge:
-      'Field service teams, agencies, and small businesses all juggle jobs, people, and money — but most tools force them into one generic shape or three disconnected apps.',
+      'Contractors juggle a CRM, a canvassing app, a photo app, a scheduling tool, invoicing and spreadsheets for insurance math. Every extra app is another login, another bill, and another place where a job falls through the cracks.',
     solution:
-      'One shared foundation with distinct experiences on top: field service management, agency management, and day-to-day business operations.',
-    technologies: ['Laravel', 'Livewire', 'PHP'],
+      'One Laravel engine with strict company isolation and three branded editions on top: pipeline boards, insurance claim math to the penny, door-knocking maps with live storm reports, estimates and invoices with Stripe, two-way texting, a crew time clock, money reports, an AI office assistant that runs on each company’s own AI key, and native phone apps. Covered by 700+ automated tests and deployed from GitHub on every merge.',
+    technologies: ['Laravel', 'Livewire', 'PHP', 'MySQL', 'Stripe', 'Twilio', 'Flutter', 'AI'],
     visual: 'operations',
-    // Parked until all three sites load reliably. Uncomment to go live:
-    // liveSites: [
-    //   { label: 'RunTheJob', url: 'https://runthejob.com' },
-    //   { label: 'RunTheAgency', url: 'https://runtheagency.com' },
-    //   { label: 'RunTheBiz', url: 'https://runthebiz.com' },
-    // ],
-    liveNote: 'Product in development. A sanitized demo with fictional data is on the way.',
+    liveSites: [
+      { label: 'RunTheJob', url: 'https://runthejob.app' },
+      { label: 'RunTheBiz', url: 'https://runthebiz.app' },
+      { label: 'RunTheAgency', url: 'https://runtheagency.app' },
+    ],
+    liveNote: 'The real, live sites. Press “Try the demo” on any of them to click around a sample company: every name and number in it is made up.',
   },
   frap: {
     name: 'FRAP',
@@ -96,15 +95,15 @@ export const caseStudies: Record<string, CaseStudy> = {
     category: 'CLIENT PROJECT / WORDPRESS / CONTRACTING',
     headline: 'BUILT FOR THE JOB SITE.',
     description:
-      'Custom WordPress development for an insurance restoration and contracting business.',
+      'Website, SEO and lead capture for a Colorado roofing and insurance restoration contractor, moving off WordPress to a fast custom PHP build.',
     challenge:
-      'Homeowners dealing with damage and insurance claims need fast answers and trust. A generic template doesn’t earn either.',
+      'Homeowners dealing with damage and insurance claims need fast answers and trust. A slow, boxy template doesn’t earn either, and leads were getting lost.',
     solution:
-      'A custom WordPress build focused on clear services, credibility, and getting homeowners to reach out.',
-    technologies: ['WordPress', 'PHP', 'JavaScript'],
+      'A custom rebuild with every old URL redirected, structured SEO, downloadable homeowner guides that email themselves, and leads that land straight in the contractor’s job board. The current WordPress site stays live until the owner approves the new one.',
+    technologies: ['PHP', 'SEO', 'JavaScript', 'WordPress (current site)'],
     visual: 'contracting',
     liveSites: [{ label: 'Website', url: 'https://nlcontractingservices.com' }],
-    liveNote: 'The live client website, shown with permission.',
+    liveNote: 'The live client website, shown with permission. The rebuild is on a preview address until the owner signs off.',
   },
   pool: {
     name: 'USA Pool Madness',
@@ -121,5 +120,75 @@ export const caseStudies: Record<string, CaseStudy> = {
     liveSites: [{ label: 'Platform', url: 'https://usapoolmadness.com' }],
     liveNote:
       'Live and actively in development. Some features are still being built — what you see is what exists today.',
+  },
+  lingo: {
+    name: 'LingoVenture',
+    category: 'LEARNING / GAMIFIED / IN DEVELOPMENT',
+    headline: 'SPEAK IT BEFORE YOU STUDY IT.',
+    description:
+      'A gamified, conversation-first language learning platform, starting with Tagalog and Taglish and growing to Spanish and French.',
+    challenge:
+      'Most language apps teach vocabulary drills. Families who want to actually talk to each other need real conversations, at the right level, that feel like a game instead of homework.',
+    solution:
+      'Conversation-based lessons organized by CEFR-style levels, user accounts and progress tracking, built to be universal so new languages slot in without a rewrite. Self-hosted on infrastructure I run.',
+    technologies: ['PHP', 'JavaScript', 'Gamification', 'Self-hosted'],
+    visual: 'language',
+    liveNote: 'In active development. A live preview arrives once the first course is public.',
+  },
+  orbit: {
+    name: 'Orbit Your Marketing',
+    category: 'MARKETING / PLATFORM / IN DEVELOPMENT',
+    headline: 'MARKETING ON AUTOPILOT.',
+    description:
+      'A marketing platform for small service businesses, included in my coaching program as its marketing system.',
+    challenge:
+      'Owners know they should post, follow up and show up online, but marketing loses to the work in front of them every week.',
+    solution:
+      'One place to plan and publish marketing, with screen casting and social publishing (starting with Facebook) on the roadmap, built so it runs without me in the room.',
+    technologies: ['PHP', 'Social APIs', 'Product Design'],
+    visual: 'orbit',
+    liveNote: 'In development. Screen casting and Facebook publishing are being built now.',
+  },
+  elevated: {
+    name: 'Elevated Financial',
+    category: 'WEBSITE / FINANCE / MY BUSINESS',
+    headline: 'NUMBERS YOU CAN ACT ON.',
+    description:
+      'The website for my accounting, bookkeeping, fractional CFO and tax strategy practice.',
+    challenge:
+      'Business owners shopping for financial help need to trust you before they ever book a call, and most accounting sites read like a tax form.',
+    solution:
+      'A clear, plain-language site built around what owners actually ask for: clean books, a CFO view of the numbers, and tax strategy.',
+    technologies: ['Web Design', 'SEO', 'Copywriting'],
+    visual: 'finance',
+    liveNote: 'My own business. Live preview coming once the refreshed site is published.',
+  },
+  motm: {
+    name: 'Marketing Over The Moon',
+    category: 'STUDIO / WEB / HOSTING',
+    headline: 'THE STUDIO BEHIND THE SITES.',
+    description:
+      'My web design, development and hosting studio. Most of the sites on this page are built and hosted under it.',
+    challenge:
+      'Small businesses need a site that looks great, loads fast and brings in work, without becoming their own IT department.',
+    solution:
+      'Done-for-you design, development, hosting and growth on infrastructure I run myself, with every project deployed from GitHub.',
+    technologies: ['PHP', 'Laravel', 'WHM / cPanel', 'GitHub Actions'],
+    visual: 'studio',
+    liveNote: 'You are looking at one of its sites right now.',
+  },
+  orchid: {
+    name: 'Midnight Orchid TC',
+    category: 'BRAND / LAUNCH / IN PROGRESS',
+    headline: 'A BUSINESS, FROM NAME TO LAUNCH.',
+    description:
+      'A full launch package for a real estate transaction coordination business: name, brand, website and setup.',
+    challenge:
+      'A new service business needs to look established on day one, and every piece (name, brand, site, systems) has to agree.',
+    solution:
+      'One launch plan covering naming, brand direction, the website and the tools to run it, built alongside the owner.',
+    technologies: ['Branding', 'Web Design', 'Business Setup'],
+    visual: 'orchid',
+    liveNote: 'In progress. The site goes live with the brand.',
   },
 }

@@ -89,6 +89,71 @@ const previewData: Record<string, {
       { name: 'Game Experience', status: 'Design' },
     ],
   },
+  lingo: {
+    label: 'LANGUAGE LEARNING',
+    heading: 'Conversation Quests',
+    metrics: [
+      { label: 'Languages', value: '03' },
+      { label: 'Levels', value: 'A1+' },
+    ],
+    rows: [
+      { name: 'Tagalog / Taglish', status: 'Building' },
+      { name: 'Spanish', status: 'Next' },
+      { name: 'French', status: 'Next' },
+    ],
+  },
+  orbit: {
+    label: 'MARKETING PLATFORM',
+    heading: 'This Week',
+    metrics: [
+      { label: 'Channels', value: '01' },
+      { label: 'Stage', value: 'Build' },
+    ],
+    rows: [
+      { name: 'Facebook', status: 'Building' },
+      { name: 'Screen Casting', status: 'Building' },
+      { name: 'Content Plan', status: 'Design' },
+    ],
+  },
+  elevated: {
+    label: 'FINANCE PRACTICE',
+    heading: 'Services',
+    metrics: [
+      { label: 'Practice Areas', value: '04' },
+      { label: 'Clients', value: 'Ongoing' },
+    ],
+    rows: [
+      { name: 'Bookkeeping', status: 'Offered' },
+      { name: 'Fractional CFO', status: 'Offered' },
+      { name: 'Tax Strategy', status: 'Offered' },
+    ],
+  },
+  motm: {
+    label: 'WEB STUDIO',
+    heading: 'Sites Hosted',
+    metrics: [
+      { label: 'Projects', value: '11' },
+      { label: 'Deploys', value: 'GitHub' },
+    ],
+    rows: [
+      { name: 'Design', status: 'Done' },
+      { name: 'Build', status: 'Done' },
+      { name: 'Hosting', status: 'Live' },
+    ],
+  },
+  orchid: {
+    label: 'BRAND LAUNCH',
+    heading: 'Launch Plan',
+    metrics: [
+      { label: 'Steps', value: '04' },
+      { label: 'Stage', value: 'Brand' },
+    ],
+    rows: [
+      { name: 'Name', status: 'Chosen' },
+      { name: 'Brand', status: 'In progress' },
+      { name: 'Website', status: 'Next' },
+    ],
+  },
 }
 
 export default function ProjectPreview({
